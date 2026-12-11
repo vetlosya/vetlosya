@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=18&duration=2500&pause=300&color=FFFFFF&background=FFFFFF00&center=true&width=435&lines=i+can+still+remember+you;sitting+in+the+kitchen;laughing+in+the+distance%2C+darling;i+shouldn't+miss+it%2C;but+it+used+to+thrill+me;i+guess+i+miss+it%2C;you+exist+to+kill+me" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Special+Elite&duration=2000&pause=500&color=F7F7F7&center=true&vCenter=true&width=435&lines=i+could+have+been+wild;and+i+could+have+been+free;but+nature+played+this+trick+on+me;she+wants+it+now;and+she+will+not+wait;but+she's+too+rough;and+i'm+too+delicate;then%2C+on+the+sand%2C+another+man%2C;he+takes+her+hand;a+smile+lights+up+her+stupid+face%2C;and+well%2C+it+would;i+lost+my+faith+in+womanhood%2C;i+lost+my+faith+in+womanhood;i+lost;my;faith" alt="Typing SVG" /></a>
   
 <p align="center">${\textsf{\color{#AD654D} · · ────────────── }}$ ${\textsf{\color{#ffffff}· ✦ · }}$ ${\textsf{\color{#AD654D} ────────────── · · }}$
 
