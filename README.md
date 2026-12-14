@@ -32,8 +32,6 @@
 <p align="center">${\textsf{\color{#AD654D} · · ────────────── }}$ ${\textsf{\color{#ffffff}· ✦ · }}$ ${\textsf{\color{#AD654D} ────────────── · · }}$
 
 <p align="center">
-${\textsf{\color{#242424}✦ fun fact ─ L046 is my fav fish ✦}}$
-<p align="center">
-${\textsf{\color{#242424}p.s. even tho i am kind and allat im not really looking for friends,}}$
-<p align="center">
+${\textsf{\color{#242424}✦ fun fact ─ L046 is my fav fish ✦}}$<br>
+${\textsf{\color{#242424}p.s. even tho i am kind and allat im not really looking for friends,}}$<br>
 ${\textsf{\color{#242424}unless i like your attitude enough}}$
