@@ -33,3 +33,5 @@
 
 <p align="center">
 ${\textsf{\color{#242424}✦ fun fact ─ L046 is my fav fish ✦}}$
+${\textsf{\color{#242424}p.s. even tho i am kind and allat im not really looking for friends,}}$
+${\textsf{\color{#242424}unless i like your attitude enough}}$
