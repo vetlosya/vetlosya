@@ -31,6 +31,9 @@
 
 <p align="center">${\textsf{\color{#AD654D} · · ────────────── }}$ ${\textsf{\color{#ffffff}· ✦ · }}$ ${\textsf{\color{#AD654D} ────────────── · · }}$
 
+<div align="center">
+<img src = "https://i.ibb.co/HTLpmwn8/tumblr-491bdccd7c8370577073b380a90acb77-c03d2e81-2048.png" img width=320 />
+
 <p align="center">
 ${\textsf{\color{#242424}✦ fun fact ─ L046 is my fav fish ✦}}$<br>
 ${\textsf{\color{#242424}p.s. even tho i am kind and allat im not really looking for friends,}}$<br>
