@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Special+Elite&duration=2000&pause=500&color=F7F7F7&center=true&vCenter=true&width=435&lines=i+could+have+been+wild;and+i+could+have+been+free;but+nature+played+this+trick+on+me;she+wants+it+now;and+she+will+not+wait;but+she's+too+rough;and+i'm+too+delicate;then%2C+on+the+sand%2C+another+man%2C;he+takes+her+hand;a+smile+lights+up+her+stupid+face%2C;and+well%2C+it+would;i+lost+my+faith+in+womanhood%2C;i+lost+my+faith+in+womanhood;i+lost;my;faith" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Special+Elite&duration=1500&pause=200&color=F7F7F7&center=true&vCenter=true&width=435&lines=and+the+only+time+that;they+kick+him+around;he%E2%80%99s+crying+out+loud;'cause+he's+never+been+found;i'v%D0%B5+been+hearing+his+voice;from+under+th%D0%B5+ground;crying+out+loud;'cause+you're+never+around" alt="Typing SVG" /></a>
   
 <p align="center">${\textsf{\color{#670003} · · ────────────── }}$ ${\textsf{\color{#ffffff}· ✦ · }}$ ${\textsf{\color{#670003} ────────────── · · }}$
 
@@ -32,7 +32,7 @@
 <p align="center">${\textsf{\color{#670003} · · ────────────── }}$ ${\textsf{\color{#ffffff}· ✦ · }}$ ${\textsf{\color{#670003} ────────────── · · }}$
 
 <div align="center">
-<img src = "https://i.ibb.co/RkjG3gTX/tumblr-df65d2bf04c4866f9883286c11617e5f-65ef8f8b-1280.png" img width=350 />
+<img src = "https://i.ibb.co/W4J5R4XL/tumblr-df65d2bf04c4866f9883286c11617e5f-65ef8f8b-1280.png" img width=350 />
 
 <p align="center">
 ${\textsf{\color{#242424}✦ fun fact ─ L046 is my fav fish ✦}}$<br>
