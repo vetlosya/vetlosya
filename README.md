@@ -32,7 +32,7 @@
 <p align="center">${\textsf{\color{#670003} · · ────────────── }}$ ${\textsf{\color{#ffffff}· ✦ · }}$ ${\textsf{\color{#670003} ────────────── · · }}$
 
 <div align="center">
-<img src = "https://i.ibb.co/W4J5R4XL/tumblr-df65d2bf04c4866f9883286c11617e5f-65ef8f8b-1280.png" img width=350 />
+<img src = "https://i.ibb.co/W4x8BvwP/82-20261228152651.png" img width=350 />
 
 <p align="center">
 ${\textsf{\color{#242424}✦ fun fact ─ L046 is my fav fish ✦}}$<br>
